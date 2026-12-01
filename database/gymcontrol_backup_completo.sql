@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict YnLV5ifMvl6uUVNo9sdZAPUsqsWjIkU5qxx69ZwxRZeT9mYuTbn7BK3ap64POPE
+\restrict 8dgw466SnYYbWedX5TauUPB5jxoN8gvttuoLxJgtvLc8iTQ59ceHuV35VHnwpzR
 
 -- Dumped from database version 17.12
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -644,13 +644,14 @@ ALTER TABLE ONLY public.usuarios ALTER COLUMN id_usuario SET DEFAULT nextval('pu
 COPY public.asistencias_checkin (id_checkin, id_miembro, id_usuario, fecha_hora, acceso_permitido, detalle_estado) FROM stdin;
 1	1	1	2026-11-22 04:16:29.329668	f	Sin membresía registrada
 2	1	1	2026-11-22 04:17:16.114985	t	Vigente hasta 22/12/2026 (31 días restantes)
-3	5	3	2026-11-27 07:11:33.609682	t	Membresía vigente
-4	6	3	2026-11-27 07:11:33.609682	t	Membresía vigente
-5	8	3	2026-11-28 07:11:33.609682	t	Membresía vigente (próxima a vencer)
-6	11	3	2026-11-28 07:11:33.609682	f	Membresía vencida
-7	5	3	2026-11-29 04:11:33.609682	t	Membresía vigente
-8	7	3	2026-11-29 05:11:33.609682	t	Membresía vigente
-9	12	3	2026-11-29 06:11:33.609682	t	Membresía vigente
+10	1	1	2026-12-01 03:47:23.208028	t	Vigente hasta 22/12/2026 (21 días restantes)
+3	5	1	2026-11-27 07:11:33.609682	t	Membresía vigente
+4	6	1	2026-11-27 07:11:33.609682	t	Membresía vigente
+5	8	1	2026-11-28 07:11:33.609682	t	Membresía vigente (próxima a vencer)
+6	11	1	2026-11-28 07:11:33.609682	f	Membresía vencida
+7	5	1	2026-11-29 04:11:33.609682	t	Membresía vigente
+8	7	1	2026-11-29 05:11:33.609682	t	Membresía vigente
+9	12	1	2026-11-29 06:11:33.609682	t	Membresía vigente
 \.
 
 
@@ -661,10 +662,10 @@ COPY public.asistencias_checkin (id_checkin, id_miembro, id_usuario, fecha_hora,
 COPY public.asistencias_clase (id_asistencia_clase, id_clase, id_miembro, id_entrenador, fecha_clase, asistio) FROM stdin;
 1	1	1	1	2026-11-22	t
 3	1	1	7	2026-11-28	t
-4	2	5	11	2026-11-27	t
-5	2	6	11	2026-11-27	t
-6	3	8	11	2026-11-28	t
-7	3	10	11	2026-11-28	f
+4	2	5	1	2026-11-27	t
+5	2	6	1	2026-11-27	t
+6	3	8	1	2026-11-28	t
+7	3	10	1	2026-11-28	f
 \.
 
 
@@ -674,9 +675,9 @@ COPY public.asistencias_clase (id_asistencia_clase, id_clase, id_miembro, id_ent
 
 COPY public.clases_horarios (id_clase, nombre_clase, id_entrenador, dia_semana, hora_inicio, hora_fin, cupo_maximo, activo) FROM stdin;
 1	Zumba	1	Lunes	08:30:00	09:30:00	20	t
-2	CrossFit Funcional	11	Martes	06:00:00	07:00:00	15	t
-3	Spinning Cardio	11	Miércoles	18:00:00	19:00:00	20	t
-4	Entrenamiento de Fuerza	11	Jueves	17:30:00	18:30:00	12	t
+2	CrossFit Funcional	\N	Martes	06:00:00	07:00:00	15	t
+3	Spinning Cardio	\N	Miércoles	18:00:00	19:00:00	20	t
+4	Entrenamiento de Fuerza	\N	Jueves	17:30:00	18:30:00	12	t
 \.
 
 
@@ -694,11 +695,11 @@ COPY public.consultas_entrenador (id_consulta, id_miembro, id_entrenador, asunto
 
 COPY public.evaluaciones_fisicas (id_evaluacion, id_miembro, id_entrenador, fecha_evaluacion, peso_kg, estatura_cm, imc, porcentaje_grasa, cintura_cm, observaciones_tecnica, lesiones_alertas, creado_en) FROM stdin;
 1	3	6	2026-11-25	117.70	178.00	37.15	18.50	121.00	\N	\N	2026-11-25 21:01:45.434375
-2	5	11	2026-10-15	86.50	178.00	27.30	22.50	92.00	Inicio de plan de recomposición corporal. Buena movilidad general.	Leve tensión lumbar al peso muerto.	2026-11-29 07:11:33.609682
-3	5	11	2026-11-14	83.20	178.00	26.26	20.10	88.50	Mejoró técnica en sentadilla libre y resistencia cardiovascular.	Sin molestias lumbares actuales.	2026-11-29 07:11:33.609682
-4	5	11	2026-11-29	81.40	178.00	25.69	18.80	86.00	Excelente adherencia. Se puede incrementar carga un 5% en tren superior.	\N	2026-11-29 07:11:33.609682
-5	6	11	2026-10-30	64.00	165.00	23.51	25.00	74.00	Evaluación inicial enfocada en tonificación y resistencia.	\N	2026-11-29 07:11:33.609682
-6	6	11	2026-11-27	62.30	165.00	22.88	23.20	71.50	Buen progreso en clases de Spinning y CrossFit.	Cuidar apoyo en rodilla derecha en saltos.	2026-11-29 07:11:33.609682
+2	5	1	2026-10-15	86.50	178.00	27.30	22.50	92.00	Inicio de plan de recomposición corporal. Buena movilidad general.	Leve tensión lumbar al peso muerto.	2026-11-29 07:11:33.609682
+3	5	1	2026-11-14	83.20	178.00	26.26	20.10	88.50	Mejoró técnica en sentadilla libre y resistencia cardiovascular.	Sin molestias lumbares actuales.	2026-11-29 07:11:33.609682
+4	5	1	2026-11-29	81.40	178.00	25.69	18.80	86.00	Excelente adherencia. Se puede incrementar carga un 5% en tren superior.	\N	2026-11-29 07:11:33.609682
+5	6	1	2026-10-30	64.00	165.00	23.51	25.00	74.00	Evaluación inicial enfocada en tonificación y resistencia.	\N	2026-11-29 07:11:33.609682
+6	6	1	2026-11-27	62.30	165.00	22.88	23.20	71.50	Buen progreso en clases de Spinning y CrossFit.	Cuidar apoyo en rodilla derecha en saltos.	2026-11-29 07:11:33.609682
 \.
 
 
@@ -751,10 +752,10 @@ COPY public.movimientos_caja (id_movimiento, id_usuario, tipo_movimiento, monto,
 1	1	INGRESO	5000.00	Fondo de Agua	2026-11-22 04:24:47.588474
 2	1	INGRESO	5000.00	Fondo de Agua	2026-11-25 06:39:08.825771
 3	1	CIERRE	7000.00	Compra Agua	2026-11-25 06:39:25.881228
-4	3	APERTURA	1500.00	Fondo inicial de caja chica del turno	2026-11-29 02:11:33.609682
-5	3	INGRESO	850.00	Cobro membresía Mensual Estándar - Efectivo	2026-11-29 04:11:33.609682
-6	3	INGRESO	180.00	Venta de botellas de agua y bebidas hidratantes	2026-11-29 05:11:33.609682
-7	3	EGRESO	240.00	Compra de toallas desinfectantes y jabón para baños	2026-11-29 06:11:33.609682
+4	1	APERTURA	1500.00	Fondo inicial de caja chica del turno	2026-11-29 02:11:33.609682
+5	1	INGRESO	850.00	Cobro membresía Mensual Estándar - Efectivo	2026-11-29 04:11:33.609682
+6	1	INGRESO	180.00	Venta de botellas de agua y bebidas hidratantes	2026-11-29 05:11:33.609682
+7	1	EGRESO	240.00	Compra de toallas desinfectantes y jabón para baños	2026-11-29 06:11:33.609682
 \.
 
 
@@ -767,16 +768,17 @@ COPY public.pagos_membresia (id_pago, codigo_recibo, id_miembro, id_plan, id_usu
 2	GC-2026-0002	1	2	1	850.00	Tarjeta	2026-11-22 04:16:53.946791	2026-11-22	2026-12-22	f	\N
 3	GC-2026-0003	1	2	1	850.00	Tarjeta	2026-11-22 04:16:55.228478	2026-12-23	2027-01-22	t	Duplicado
 4	GC-2026-0004	2	3	1	2250.00	Efectivo	2026-11-22 14:45:15.883263	2026-11-22	2027-02-20	t	Duplicado
-5	REC-DEMO-001	5	7	3	2250.00	Tarjeta	2026-11-19 07:11:33.609682	2026-11-19	2027-02-17	f	\N
-6	REC-DEMO-002	6	2	3	850.00	Efectivo	2026-11-24 07:11:33.609682	2026-11-24	2026-12-24	f	\N
 7	REC-DEMO-003	7	8	1	8400.00	Transferencia	2026-11-17 07:11:33.609682	2026-11-17	2027-11-17	f	\N
-8	REC-DEMO-004	12	2	3	850.00	Efectivo	2026-11-27 07:11:33.609682	2026-11-27	2026-12-27	f	\N
-9	REC-DEMO-005	14	2	3	850.00	Tarjeta	2026-11-28 07:11:33.609682	2026-11-28	2026-12-28	f	\N
-10	REC-DEMO-006	8	2	3	850.00	Efectivo	2026-11-01 07:11:33.609682	2026-11-01	2026-12-01	f	\N
-11	REC-DEMO-007	9	2	3	850.00	Transferencia	2026-11-03 07:11:33.609682	2026-11-03	2026-12-03	f	\N
-12	REC-DEMO-008	10	2	3	850.00	Efectivo	2026-11-05 07:11:33.609682	2026-11-05	2026-12-05	f	\N
-13	REC-DEMO-009	11	2	3	850.00	Efectivo	2026-10-15 07:11:33.609682	2026-10-15	2026-11-14	f	\N
-14	REC-DEMO-010	13	1	3	150.00	Efectivo	2026-11-26 07:11:33.609682	2026-11-26	2026-11-27	t	Cliente solicitó cambio a plan mensual
+15	GC-2026-0015	9	1	1	80.00	Efectivo	2026-12-01 03:47:42.874025	2026-12-04	2026-12-05	f	\N
+5	REC-DEMO-001	5	7	1	2250.00	Tarjeta	2026-11-19 07:11:33.609682	2026-11-19	2027-02-17	f	\N
+6	REC-DEMO-002	6	2	1	850.00	Efectivo	2026-11-24 07:11:33.609682	2026-11-24	2026-12-24	f	\N
+8	REC-DEMO-004	12	2	1	850.00	Efectivo	2026-11-27 07:11:33.609682	2026-11-27	2026-12-27	f	\N
+9	REC-DEMO-005	14	2	1	850.00	Tarjeta	2026-11-28 07:11:33.609682	2026-11-28	2026-12-28	f	\N
+10	REC-DEMO-006	8	2	1	850.00	Efectivo	2026-11-01 07:11:33.609682	2026-11-01	2026-12-01	f	\N
+11	REC-DEMO-007	9	2	1	850.00	Transferencia	2026-11-03 07:11:33.609682	2026-11-03	2026-12-03	f	\N
+12	REC-DEMO-008	10	2	1	850.00	Efectivo	2026-11-05 07:11:33.609682	2026-11-05	2026-12-05	f	\N
+13	REC-DEMO-009	11	2	1	850.00	Efectivo	2026-10-15 07:11:33.609682	2026-10-15	2026-11-14	f	\N
+14	REC-DEMO-010	13	1	1	150.00	Efectivo	2026-11-26 07:11:33.609682	2026-11-26	2026-11-27	t	Cliente solicitó cambio a plan mensual
 \.
 
 
@@ -819,8 +821,8 @@ COPY public.rutinas_entrenamiento (id_rutina, id_miembro, id_entrenador, titulo_
 --
 
 COPY public.rutinas_miembros (id_rutina, id_miembro, id_entrenador, objetivo, nivel, detalle_rutina, activa, fecha_asignacion) FROM stdin;
-1	5	11	Recomposición corporal y fuerza	Intermedio	Lunes (Empuje): Press banca 4x10, Press militar 3x10, Fondos 3x12.\nMiércoles (Tirón): Dominadas asistidas 4x8, Remo con barra 4x10, Curl bíceps 3x12.\nViernes (Pierna + Core): Sentadilla 4x8, Prensa 3x12, Plancha 3x60s.	t	2026-11-19
-2	6	11	Tonificación y resistencia cardiovascular	Principiante	Martes: Circuito funcional 35 min + abdominales 3x15.\nMiércoles: Clase grupal de Spinning Cardio (18:00).\nJueves: Tren inferior con peso corporal y mancuernas ligeras 4x12.	t	2026-11-24
+1	5	1	Recomposición corporal y fuerza	Intermedio	Lunes (Empuje): Press banca 4x10, Press militar 3x10, Fondos 3x12.\nMiércoles (Tirón): Dominadas asistidas 4x8, Remo con barra 4x10, Curl bíceps 3x12.\nViernes (Pierna + Core): Sentadilla 4x8, Prensa 3x12, Plancha 3x60s.	t	2026-11-19
+2	6	1	Tonificación y resistencia cardiovascular	Principiante	Martes: Circuito funcional 35 min + abdominales 3x15.\nMiércoles: Clase grupal de Spinning Cardio (18:00).\nJueves: Tren inferior con peso corporal y mancuernas ligeras 4x12.	t	2026-11-24
 \.
 
 
@@ -829,17 +831,16 @@ COPY public.rutinas_miembros (id_rutina, id_miembro, id_entrenador, objetivo, ni
 --
 
 COPY public.usuarios (id_usuario, id_rol, nombre_completo, correo, clave_hash, telefono, especialidad, activo, creado_en, codigo_usuario) FROM stdin;
-3	2	Marcos Antonio Solis	marcosa@gmail.com	$2b$10$4c4X.Z/HEyh.y/JQjKo.9.crSE82YvkG.gkTBIpHiqNZAm1D2pBz.	98848312	Zumba	t	2026-11-22 05:03:07.243228	GC-B88E
-4	4	Fulano Mengano	fulano@gmail.com	$2b$10$YKhhlcIKiyOIIWkIjHgY..j72nTsnW2lb7C90CpSdo1iwsBjOpo62	\N	\N	t	2026-11-22 05:23:34.679656	GC-DCD9
-6	1	Emerson Daniel Santos Diaz	emerson@gmail.com	$2b$10$pgd4amMDAOgkam0RXyCc7.NYxk4qjU/xLfVjg6hm0X.c0jtrBD0Cu	00000000	Pesas	t	2026-11-22 18:12:09.549936	GC-6VU4
-7	1	Anthony Joel Gonzales Juárez	anthony@gmail.com	$2b$10$yl3wGK9BZwAD.hGnuhPf9.V4uNHgM.3CImqYnw0lcNLqdaZW6yJkm	0000000	\N	t	2026-11-22 18:14:07.601898	GC-7DVZ
-8	1	Johan Moises Lopez Moran	johan@gmail.com	$2b$10$Jg3Og.Ao3cEGenQw4P9G4.4HvCobKUakpWlHKxPpZ/GqEl8jDdw/y	0000000	\N	t	2026-11-22 18:16:28.097077	GC-9R5H
-9	1	Lohany Jearitza Miranda Rodriguez	lohany@gmail.com	$2b$10$1vM3P32hzAJ6c97In9s0uedxPyF.ib5yZgE5cHeqDHEzmna2MFz9C	11110000	\N	t	2026-11-22 18:16:58.405617	GC-YKJA
-10	1	Sara Yireh Villanueva Rodriguez	sara@gmail.com	$2b$10$zPynR7B4h4NyaYoft8.Z9ObQnaLMIpIFhvz5wA6y.KaAccPUeSLzO	0101010101	\N	t	2026-11-22 18:17:23.176905	GC-YX9E
-11	3	Tomas Crisanto	tomas@gmail.com	$2b$10$BHsIxFTqKy6/3eys70RhAevaydlVdf4/XxM679IGH95h1cFNRjrYC	\N	\N	t	2026-11-22 18:29:43.603464	GC-YUY9
-12	4	Maria Lopez Sanchez	maria@gmail.com	$2b$10$RtpbmQ6UGcBwlC81PnGvjugfb/U0HGS.kzvOtg7KkYx.HRnMxhj3.	33355785	\N	t	2026-11-24 03:52:18.933893	GC-KJZ3
-13	4	Mario Antonio Perez	marioantonio@gmail.com	$2b$10$Wzd5hQptJ88i2ew2y9NrE.72/UaF7usQ1Hh8vVqfG8Cw09pv9UcnC	3307-4920	\N	t	2026-11-28 06:06:38.012564	GC-WMR4
-1	1	Ostin Crisanto	admin@gymcontrol.com	$2b$10$OOt7E35FOKDuPMOtIQ3CzeGBpUcweSOeRpo/4qf9BAIUF1NDhYk.W	\N	\N	t	2026-11-22 03:54:39.999924	GC-8X4M
+1	1	Ostin Crisanto	admin@gymcontrol.com	$2b$10$OOt7E35FOKDuPMOtIQ3CzeGBpUcweSOeRpo/4qf9BAIUF1NDhYk.W	9900-0001	Administración General	t	2026-11-22 03:54:39.999924	GC-8X4M
+6	1	Emerson Daniel Santos Diaz	emerson@gmail.com	$2b$10$pgd4amMDAOgkam0RXyCc7.NYxk4qjU/xLfVjg6hm0X.c0jtrBD0Cu	9900-0002	Pesas y Musculación	t	2026-11-22 18:12:09.549936	GC-6VU4
+7	1	Anthony Joel Gonzales Juárez	anthony@gmail.com	$2b$10$yl3wGK9BZwAD.hGnuhPf9.V4uNHgM.3CImqYnw0lcNLqdaZW6yJkm	9900-0003	CrossFit	t	2026-11-22 18:14:07.601898	GC-7DVZ
+8	1	Johan Moises Lopez Moran	johan@gmail.com	$2b$10$Jg3Og.Ao3cEGenQw4P9G4.4HvCobKUakpWlHKxPpZ/GqEl8jDdw/y	9900-0004	Entrenamiento Funcional	t	2026-11-22 18:16:28.097077	GC-9R5H
+9	1	Lohany Jearitza Miranda Rodriguez	lohany@gmail.com	$2b$10$1vM3P32hzAJ6c97In9s0uedxPyF.ib5yZgE5cHeqDHEzmna2MFz9C	9900-0005	Zumba y Cardio	t	2026-11-22 18:16:58.405617	GC-YKJA
+10	1	Sara Yireh Villanueva Rodriguez	sara@gmail.com	$2b$10$zPynR7B4h4NyaYoft8.Z9ObQnaLMIpIFhvz5wA6y.KaAccPUeSLzO	9900-0006	Spinning y Nutrición	t	2026-11-22 18:17:23.176905	GC-YX9E
+14	2	Recepcionista	recepcionista@gymcontrol.com	$2b$10$C/Fuen/CkphY2BIebNPggupkmHBRxEZKpbk5Nhtt0riHxjjJzMmtm	88128992	\N	t	2026-12-01 05:02:55.640233	GC-9MPT
+15	3	Entrenador	entrenador@gymcontrol.com	$2b$10$sknZTKdxLNZbMwo4YMJre.ViOodQlkZibYhPhdxbNrVrt55L3Ygc6	98848312	Crossfit	t	2026-12-01 05:04:47.500208	GC-5PU4
+16	4	Cliente	cliente@gymcontrol.com	$2b$10$UL8ntOF4OLY5QbN2JNraquAVngy4e4K8fRXpzZqSRs0jBcGbm7DCK	32299019	\N	t	2026-12-01 05:05:37.434395	GC-DMYT
+18	1	Administrador	administrador@gymcontrol.com	$2b$10$K81svjz/f0/fs3A0Qge3pu8ho6SjlFW1Pr2rpbUjw6Ezq3DF9lvAO	98283921	\N	t	2026-12-01 05:07:14.319609	GC-PUCE
 \.
 
 
@@ -847,7 +848,7 @@ COPY public.usuarios (id_usuario, id_rol, nombre_completo, correo, clave_hash, t
 -- Name: asistencias_checkin_id_checkin_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.asistencias_checkin_id_checkin_seq', 9, true);
+SELECT pg_catalog.setval('public.asistencias_checkin_id_checkin_seq', 10, true);
 
 
 --
@@ -903,7 +904,7 @@ SELECT pg_catalog.setval('public.movimientos_caja_id_movimiento_seq', 7, true);
 -- Name: pagos_membresia_id_pago_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.pagos_membresia_id_pago_seq', 14, true);
+SELECT pg_catalog.setval('public.pagos_membresia_id_pago_seq', 15, true);
 
 
 --
@@ -938,7 +939,7 @@ SELECT pg_catalog.setval('public.rutinas_miembros_id_rutina_seq', 2, true);
 -- Name: usuarios_id_usuario_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.usuarios_id_usuario_seq', 13, true);
+SELECT pg_catalog.setval('public.usuarios_id_usuario_seq', 18, true);
 
 
 --
@@ -1305,5 +1306,5 @@ ALTER TABLE ONLY public.usuarios
 -- PostgreSQL database dump complete
 --
 
-\unrestrict YnLV5ifMvl6uUVNo9sdZAPUsqsWjIkU5qxx69ZwxRZeT9mYuTbn7BK3ap64POPE
+\unrestrict 8dgw466SnYYbWedX5TauUPB5jxoN8gvttuoLxJgtvLc8iTQ59ceHuV35VHnwpzR
 

@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict ldeivOcnmoD7aTcW7b5SdSR5OHu9wv2QYeS9esQvnWJXvcFerGOPJHemSwspIPY
+\restrict QPu50d7JRczRUvcVXUI16RxPh72AXZaSpWtmcq9jvyNBuyFKAZYX3nsUNbdEiMt
 
 -- Dumped from database version 17.12
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -1001,5 +1001,5 @@ ALTER TABLE ONLY public.usuarios
 -- PostgreSQL database dump complete
 --
 
-\unrestrict ldeivOcnmoD7aTcW7b5SdSR5OHu9wv2QYeS9esQvnWJXvcFerGOPJHemSwspIPY
+\unrestrict QPu50d7JRczRUvcVXUI16RxPh72AXZaSpWtmcq9jvyNBuyFKAZYX3nsUNbdEiMt
 

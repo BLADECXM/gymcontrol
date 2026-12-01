@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict QJ8ecgbCZ0CFjD1VRZVcCmOrsLv0jxKsou3JcQBTjHa7aA2GLOO4g3OcXTfjmrj
+\restrict jVNQa7tmjuF58yUbR4cFjHLB7I9gPSFT0DadxijqEF7QC56TMriQ11jJ5gAJSjx
 
 -- Dumped from database version 17.12
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -33,17 +33,16 @@ INSERT INTO public.roles VALUES (4, 'Cliente');
 -- Data for Name: usuarios; Type: TABLE DATA; Schema: public; Owner: -
 --
 
-INSERT INTO public.usuarios VALUES (3, 2, 'Marcos Antonio Solis', 'marcosa@gmail.com', '$2b$10$4c4X.Z/HEyh.y/JQjKo.9.crSE82YvkG.gkTBIpHiqNZAm1D2pBz.', '98848312', 'Zumba', true, '2026-11-22 05:03:07.243228', 'GC-B88E');
-INSERT INTO public.usuarios VALUES (4, 4, 'Fulano Mengano', 'fulano@gmail.com', '$2b$10$YKhhlcIKiyOIIWkIjHgY..j72nTsnW2lb7C90CpSdo1iwsBjOpo62', NULL, NULL, true, '2026-11-22 05:23:34.679656', 'GC-DCD9');
-INSERT INTO public.usuarios VALUES (6, 1, 'Emerson Daniel Santos Diaz', 'emerson@gmail.com', '$2b$10$pgd4amMDAOgkam0RXyCc7.NYxk4qjU/xLfVjg6hm0X.c0jtrBD0Cu', '00000000', 'Pesas', true, '2026-11-22 18:12:09.549936', 'GC-6VU4');
-INSERT INTO public.usuarios VALUES (7, 1, 'Anthony Joel Gonzales Juárez', 'anthony@gmail.com', '$2b$10$yl3wGK9BZwAD.hGnuhPf9.V4uNHgM.3CImqYnw0lcNLqdaZW6yJkm', '0000000', NULL, true, '2026-11-22 18:14:07.601898', 'GC-7DVZ');
-INSERT INTO public.usuarios VALUES (8, 1, 'Johan Moises Lopez Moran', 'johan@gmail.com', '$2b$10$Jg3Og.Ao3cEGenQw4P9G4.4HvCobKUakpWlHKxPpZ/GqEl8jDdw/y', '0000000', NULL, true, '2026-11-22 18:16:28.097077', 'GC-9R5H');
-INSERT INTO public.usuarios VALUES (9, 1, 'Lohany Jearitza Miranda Rodriguez', 'lohany@gmail.com', '$2b$10$1vM3P32hzAJ6c97In9s0uedxPyF.ib5yZgE5cHeqDHEzmna2MFz9C', '11110000', NULL, true, '2026-11-22 18:16:58.405617', 'GC-YKJA');
-INSERT INTO public.usuarios VALUES (10, 1, 'Sara Yireh Villanueva Rodriguez', 'sara@gmail.com', '$2b$10$zPynR7B4h4NyaYoft8.Z9ObQnaLMIpIFhvz5wA6y.KaAccPUeSLzO', '0101010101', NULL, true, '2026-11-22 18:17:23.176905', 'GC-YX9E');
-INSERT INTO public.usuarios VALUES (11, 3, 'Tomas Crisanto', 'tomas@gmail.com', '$2b$10$BHsIxFTqKy6/3eys70RhAevaydlVdf4/XxM679IGH95h1cFNRjrYC', NULL, NULL, true, '2026-11-22 18:29:43.603464', 'GC-YUY9');
-INSERT INTO public.usuarios VALUES (12, 4, 'Maria Lopez Sanchez', 'maria@gmail.com', '$2b$10$RtpbmQ6UGcBwlC81PnGvjugfb/U0HGS.kzvOtg7KkYx.HRnMxhj3.', '33355785', NULL, true, '2026-11-24 03:52:18.933893', 'GC-KJZ3');
-INSERT INTO public.usuarios VALUES (13, 4, 'Mario Antonio Perez', 'marioantonio@gmail.com', '$2b$10$Wzd5hQptJ88i2ew2y9NrE.72/UaF7usQ1Hh8vVqfG8Cw09pv9UcnC', '3307-4920', NULL, true, '2026-11-28 06:06:38.012564', 'GC-WMR4');
-INSERT INTO public.usuarios VALUES (1, 1, 'Ostin Crisanto', 'admin@gymcontrol.com', '$2b$10$OOt7E35FOKDuPMOtIQ3CzeGBpUcweSOeRpo/4qf9BAIUF1NDhYk.W', NULL, NULL, true, '2026-11-22 03:54:39.999924', 'GC-8X4M');
+INSERT INTO public.usuarios VALUES (1, 1, 'Ostin Crisanto', 'admin@gymcontrol.com', '$2b$10$OOt7E35FOKDuPMOtIQ3CzeGBpUcweSOeRpo/4qf9BAIUF1NDhYk.W', '9900-0001', 'Administración General', true, '2026-11-22 03:54:39.999924', 'GC-8X4M');
+INSERT INTO public.usuarios VALUES (6, 1, 'Emerson Daniel Santos Diaz', 'emerson@gmail.com', '$2b$10$pgd4amMDAOgkam0RXyCc7.NYxk4qjU/xLfVjg6hm0X.c0jtrBD0Cu', '9900-0002', 'Pesas y Musculación', true, '2026-11-22 18:12:09.549936', 'GC-6VU4');
+INSERT INTO public.usuarios VALUES (7, 1, 'Anthony Joel Gonzales Juárez', 'anthony@gmail.com', '$2b$10$yl3wGK9BZwAD.hGnuhPf9.V4uNHgM.3CImqYnw0lcNLqdaZW6yJkm', '9900-0003', 'CrossFit', true, '2026-11-22 18:14:07.601898', 'GC-7DVZ');
+INSERT INTO public.usuarios VALUES (8, 1, 'Johan Moises Lopez Moran', 'johan@gmail.com', '$2b$10$Jg3Og.Ao3cEGenQw4P9G4.4HvCobKUakpWlHKxPpZ/GqEl8jDdw/y', '9900-0004', 'Entrenamiento Funcional', true, '2026-11-22 18:16:28.097077', 'GC-9R5H');
+INSERT INTO public.usuarios VALUES (9, 1, 'Lohany Jearitza Miranda Rodriguez', 'lohany@gmail.com', '$2b$10$1vM3P32hzAJ6c97In9s0uedxPyF.ib5yZgE5cHeqDHEzmna2MFz9C', '9900-0005', 'Zumba y Cardio', true, '2026-11-22 18:16:58.405617', 'GC-YKJA');
+INSERT INTO public.usuarios VALUES (10, 1, 'Sara Yireh Villanueva Rodriguez', 'sara@gmail.com', '$2b$10$zPynR7B4h4NyaYoft8.Z9ObQnaLMIpIFhvz5wA6y.KaAccPUeSLzO', '9900-0006', 'Spinning y Nutrición', true, '2026-11-22 18:17:23.176905', 'GC-YX9E');
+INSERT INTO public.usuarios VALUES (14, 2, 'Recepcionista', 'recepcionista@gymcontrol.com', '$2b$10$C/Fuen/CkphY2BIebNPggupkmHBRxEZKpbk5Nhtt0riHxjjJzMmtm', '88128992', NULL, true, '2026-12-01 05:02:55.640233', 'GC-9MPT');
+INSERT INTO public.usuarios VALUES (15, 3, 'Entrenador', 'entrenador@gymcontrol.com', '$2b$10$sknZTKdxLNZbMwo4YMJre.ViOodQlkZibYhPhdxbNrVrt55L3Ygc6', '98848312', 'Crossfit', true, '2026-12-01 05:04:47.500208', 'GC-5PU4');
+INSERT INTO public.usuarios VALUES (16, 4, 'Cliente', 'cliente@gymcontrol.com', '$2b$10$UL8ntOF4OLY5QbN2JNraquAVngy4e4K8fRXpzZqSRs0jBcGbm7DCK', '32299019', NULL, true, '2026-12-01 05:05:37.434395', 'GC-DMYT');
+INSERT INTO public.usuarios VALUES (18, 1, 'Administrador', 'administrador@gymcontrol.com', '$2b$10$K81svjz/f0/fs3A0Qge3pu8ho6SjlFW1Pr2rpbUjw6Ezq3DF9lvAO', '98283921', NULL, true, '2026-12-01 05:07:14.319609', 'GC-PUCE');
 
 
 --
@@ -72,13 +71,14 @@ INSERT INTO public.miembros VALUES (14, NULL, '0501-1994-06102', 'Gabriela Patri
 
 INSERT INTO public.asistencias_checkin VALUES (1, 1, 1, '2026-11-22 04:16:29.329668', false, 'Sin membresía registrada');
 INSERT INTO public.asistencias_checkin VALUES (2, 1, 1, '2026-11-22 04:17:16.114985', true, 'Vigente hasta 22/12/2026 (31 días restantes)');
-INSERT INTO public.asistencias_checkin VALUES (3, 5, 3, '2026-11-27 07:11:33.609682', true, 'Membresía vigente');
-INSERT INTO public.asistencias_checkin VALUES (4, 6, 3, '2026-11-27 07:11:33.609682', true, 'Membresía vigente');
-INSERT INTO public.asistencias_checkin VALUES (5, 8, 3, '2026-11-28 07:11:33.609682', true, 'Membresía vigente (próxima a vencer)');
-INSERT INTO public.asistencias_checkin VALUES (6, 11, 3, '2026-11-28 07:11:33.609682', false, 'Membresía vencida');
-INSERT INTO public.asistencias_checkin VALUES (7, 5, 3, '2026-11-29 04:11:33.609682', true, 'Membresía vigente');
-INSERT INTO public.asistencias_checkin VALUES (8, 7, 3, '2026-11-29 05:11:33.609682', true, 'Membresía vigente');
-INSERT INTO public.asistencias_checkin VALUES (9, 12, 3, '2026-11-29 06:11:33.609682', true, 'Membresía vigente');
+INSERT INTO public.asistencias_checkin VALUES (10, 1, 1, '2026-12-01 03:47:23.208028', true, 'Vigente hasta 22/12/2026 (21 días restantes)');
+INSERT INTO public.asistencias_checkin VALUES (3, 5, 1, '2026-11-27 07:11:33.609682', true, 'Membresía vigente');
+INSERT INTO public.asistencias_checkin VALUES (4, 6, 1, '2026-11-27 07:11:33.609682', true, 'Membresía vigente');
+INSERT INTO public.asistencias_checkin VALUES (5, 8, 1, '2026-11-28 07:11:33.609682', true, 'Membresía vigente (próxima a vencer)');
+INSERT INTO public.asistencias_checkin VALUES (6, 11, 1, '2026-11-28 07:11:33.609682', false, 'Membresía vencida');
+INSERT INTO public.asistencias_checkin VALUES (7, 5, 1, '2026-11-29 04:11:33.609682', true, 'Membresía vigente');
+INSERT INTO public.asistencias_checkin VALUES (8, 7, 1, '2026-11-29 05:11:33.609682', true, 'Membresía vigente');
+INSERT INTO public.asistencias_checkin VALUES (9, 12, 1, '2026-11-29 06:11:33.609682', true, 'Membresía vigente');
 
 
 --
@@ -86,9 +86,9 @@ INSERT INTO public.asistencias_checkin VALUES (9, 12, 3, '2026-11-29 06:11:33.60
 --
 
 INSERT INTO public.clases_horarios VALUES (1, 'Zumba', 1, 'Lunes', '08:30:00', '09:30:00', 20, true);
-INSERT INTO public.clases_horarios VALUES (2, 'CrossFit Funcional', 11, 'Martes', '06:00:00', '07:00:00', 15, true);
-INSERT INTO public.clases_horarios VALUES (3, 'Spinning Cardio', 11, 'Miércoles', '18:00:00', '19:00:00', 20, true);
-INSERT INTO public.clases_horarios VALUES (4, 'Entrenamiento de Fuerza', 11, 'Jueves', '17:30:00', '18:30:00', 12, true);
+INSERT INTO public.clases_horarios VALUES (2, 'CrossFit Funcional', NULL, 'Martes', '06:00:00', '07:00:00', 15, true);
+INSERT INTO public.clases_horarios VALUES (3, 'Spinning Cardio', NULL, 'Miércoles', '18:00:00', '19:00:00', 20, true);
+INSERT INTO public.clases_horarios VALUES (4, 'Entrenamiento de Fuerza', NULL, 'Jueves', '17:30:00', '18:30:00', 12, true);
 
 
 --
@@ -97,10 +97,10 @@ INSERT INTO public.clases_horarios VALUES (4, 'Entrenamiento de Fuerza', 11, 'Ju
 
 INSERT INTO public.asistencias_clase VALUES (1, 1, 1, 1, '2026-11-22', true);
 INSERT INTO public.asistencias_clase VALUES (3, 1, 1, 7, '2026-11-28', true);
-INSERT INTO public.asistencias_clase VALUES (4, 2, 5, 11, '2026-11-27', true);
-INSERT INTO public.asistencias_clase VALUES (5, 2, 6, 11, '2026-11-27', true);
-INSERT INTO public.asistencias_clase VALUES (6, 3, 8, 11, '2026-11-28', true);
-INSERT INTO public.asistencias_clase VALUES (7, 3, 10, 11, '2026-11-28', false);
+INSERT INTO public.asistencias_clase VALUES (4, 2, 5, 1, '2026-11-27', true);
+INSERT INTO public.asistencias_clase VALUES (5, 2, 6, 1, '2026-11-27', true);
+INSERT INTO public.asistencias_clase VALUES (6, 3, 8, 1, '2026-11-28', true);
+INSERT INTO public.asistencias_clase VALUES (7, 3, 10, 1, '2026-11-28', false);
 
 
 --
@@ -114,11 +114,11 @@ INSERT INTO public.asistencias_clase VALUES (7, 3, 10, 11, '2026-11-28', false);
 --
 
 INSERT INTO public.evaluaciones_fisicas VALUES (1, 3, 6, '2026-11-25', 117.70, 178.00, 37.15, 18.50, 121.00, NULL, NULL, '2026-11-25 21:01:45.434375');
-INSERT INTO public.evaluaciones_fisicas VALUES (2, 5, 11, '2026-10-15', 86.50, 178.00, 27.30, 22.50, 92.00, 'Inicio de plan de recomposición corporal. Buena movilidad general.', 'Leve tensión lumbar al peso muerto.', '2026-11-29 07:11:33.609682');
-INSERT INTO public.evaluaciones_fisicas VALUES (3, 5, 11, '2026-11-14', 83.20, 178.00, 26.26, 20.10, 88.50, 'Mejoró técnica en sentadilla libre y resistencia cardiovascular.', 'Sin molestias lumbares actuales.', '2026-11-29 07:11:33.609682');
-INSERT INTO public.evaluaciones_fisicas VALUES (4, 5, 11, '2026-11-29', 81.40, 178.00, 25.69, 18.80, 86.00, 'Excelente adherencia. Se puede incrementar carga un 5% en tren superior.', NULL, '2026-11-29 07:11:33.609682');
-INSERT INTO public.evaluaciones_fisicas VALUES (5, 6, 11, '2026-10-30', 64.00, 165.00, 23.51, 25.00, 74.00, 'Evaluación inicial enfocada en tonificación y resistencia.', NULL, '2026-11-29 07:11:33.609682');
-INSERT INTO public.evaluaciones_fisicas VALUES (6, 6, 11, '2026-11-27', 62.30, 165.00, 22.88, 23.20, 71.50, 'Buen progreso en clases de Spinning y CrossFit.', 'Cuidar apoyo en rodilla derecha en saltos.', '2026-11-29 07:11:33.609682');
+INSERT INTO public.evaluaciones_fisicas VALUES (2, 5, 1, '2026-10-15', 86.50, 178.00, 27.30, 22.50, 92.00, 'Inicio de plan de recomposición corporal. Buena movilidad general.', 'Leve tensión lumbar al peso muerto.', '2026-11-29 07:11:33.609682');
+INSERT INTO public.evaluaciones_fisicas VALUES (3, 5, 1, '2026-11-14', 83.20, 178.00, 26.26, 20.10, 88.50, 'Mejoró técnica en sentadilla libre y resistencia cardiovascular.', 'Sin molestias lumbares actuales.', '2026-11-29 07:11:33.609682');
+INSERT INTO public.evaluaciones_fisicas VALUES (4, 5, 1, '2026-11-29', 81.40, 178.00, 25.69, 18.80, 86.00, 'Excelente adherencia. Se puede incrementar carga un 5% en tren superior.', NULL, '2026-11-29 07:11:33.609682');
+INSERT INTO public.evaluaciones_fisicas VALUES (5, 6, 1, '2026-10-30', 64.00, 165.00, 23.51, 25.00, 74.00, 'Evaluación inicial enfocada en tonificación y resistencia.', NULL, '2026-11-29 07:11:33.609682');
+INSERT INTO public.evaluaciones_fisicas VALUES (6, 6, 1, '2026-11-27', 62.30, 165.00, 22.88, 23.20, 71.50, 'Buen progreso en clases de Spinning y CrossFit.', 'Cuidar apoyo en rodilla derecha en saltos.', '2026-11-29 07:11:33.609682');
 
 
 --
@@ -145,10 +145,10 @@ INSERT INTO public.inscripciones_clase VALUES (11, 4, 14, '2026-11-29');
 INSERT INTO public.movimientos_caja VALUES (1, 1, 'INGRESO', 5000.00, 'Fondo de Agua', '2026-11-22 04:24:47.588474');
 INSERT INTO public.movimientos_caja VALUES (2, 1, 'INGRESO', 5000.00, 'Fondo de Agua', '2026-11-25 06:39:08.825771');
 INSERT INTO public.movimientos_caja VALUES (3, 1, 'CIERRE', 7000.00, 'Compra Agua', '2026-11-25 06:39:25.881228');
-INSERT INTO public.movimientos_caja VALUES (4, 3, 'APERTURA', 1500.00, 'Fondo inicial de caja chica del turno', '2026-11-29 02:11:33.609682');
-INSERT INTO public.movimientos_caja VALUES (5, 3, 'INGRESO', 850.00, 'Cobro membresía Mensual Estándar - Efectivo', '2026-11-29 04:11:33.609682');
-INSERT INTO public.movimientos_caja VALUES (6, 3, 'INGRESO', 180.00, 'Venta de botellas de agua y bebidas hidratantes', '2026-11-29 05:11:33.609682');
-INSERT INTO public.movimientos_caja VALUES (7, 3, 'EGRESO', 240.00, 'Compra de toallas desinfectantes y jabón para baños', '2026-11-29 06:11:33.609682');
+INSERT INTO public.movimientos_caja VALUES (4, 1, 'APERTURA', 1500.00, 'Fondo inicial de caja chica del turno', '2026-11-29 02:11:33.609682');
+INSERT INTO public.movimientos_caja VALUES (5, 1, 'INGRESO', 850.00, 'Cobro membresía Mensual Estándar - Efectivo', '2026-11-29 04:11:33.609682');
+INSERT INTO public.movimientos_caja VALUES (6, 1, 'INGRESO', 180.00, 'Venta de botellas de agua y bebidas hidratantes', '2026-11-29 05:11:33.609682');
+INSERT INTO public.movimientos_caja VALUES (7, 1, 'EGRESO', 240.00, 'Compra de toallas desinfectantes y jabón para baños', '2026-11-29 06:11:33.609682');
 
 
 --
@@ -171,16 +171,17 @@ INSERT INTO public.pagos_membresia VALUES (1, 'GC-2026-0001', 1, 1, 1, 80.00, 'T
 INSERT INTO public.pagos_membresia VALUES (2, 'GC-2026-0002', 1, 2, 1, 850.00, 'Tarjeta', '2026-11-22 04:16:53.946791', '2026-11-22', '2026-12-22', false, NULL);
 INSERT INTO public.pagos_membresia VALUES (3, 'GC-2026-0003', 1, 2, 1, 850.00, 'Tarjeta', '2026-11-22 04:16:55.228478', '2026-12-23', '2027-01-22', true, 'Duplicado');
 INSERT INTO public.pagos_membresia VALUES (4, 'GC-2026-0004', 2, 3, 1, 2250.00, 'Efectivo', '2026-11-22 14:45:15.883263', '2026-11-22', '2027-02-20', true, 'Duplicado');
-INSERT INTO public.pagos_membresia VALUES (5, 'REC-DEMO-001', 5, 7, 3, 2250.00, 'Tarjeta', '2026-11-19 07:11:33.609682', '2026-11-19', '2027-02-17', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (6, 'REC-DEMO-002', 6, 2, 3, 850.00, 'Efectivo', '2026-11-24 07:11:33.609682', '2026-11-24', '2026-12-24', false, NULL);
 INSERT INTO public.pagos_membresia VALUES (7, 'REC-DEMO-003', 7, 8, 1, 8400.00, 'Transferencia', '2026-11-17 07:11:33.609682', '2026-11-17', '2027-11-17', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (8, 'REC-DEMO-004', 12, 2, 3, 850.00, 'Efectivo', '2026-11-27 07:11:33.609682', '2026-11-27', '2026-12-27', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (9, 'REC-DEMO-005', 14, 2, 3, 850.00, 'Tarjeta', '2026-11-28 07:11:33.609682', '2026-11-28', '2026-12-28', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (10, 'REC-DEMO-006', 8, 2, 3, 850.00, 'Efectivo', '2026-11-01 07:11:33.609682', '2026-11-01', '2026-12-01', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (11, 'REC-DEMO-007', 9, 2, 3, 850.00, 'Transferencia', '2026-11-03 07:11:33.609682', '2026-11-03', '2026-12-03', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (12, 'REC-DEMO-008', 10, 2, 3, 850.00, 'Efectivo', '2026-11-05 07:11:33.609682', '2026-11-05', '2026-12-05', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (13, 'REC-DEMO-009', 11, 2, 3, 850.00, 'Efectivo', '2026-10-15 07:11:33.609682', '2026-10-15', '2026-11-14', false, NULL);
-INSERT INTO public.pagos_membresia VALUES (14, 'REC-DEMO-010', 13, 1, 3, 150.00, 'Efectivo', '2026-11-26 07:11:33.609682', '2026-11-26', '2026-11-27', true, 'Cliente solicitó cambio a plan mensual');
+INSERT INTO public.pagos_membresia VALUES (15, 'GC-2026-0015', 9, 1, 1, 80.00, 'Efectivo', '2026-12-01 03:47:42.874025', '2026-12-04', '2026-12-05', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (5, 'REC-DEMO-001', 5, 7, 1, 2250.00, 'Tarjeta', '2026-11-19 07:11:33.609682', '2026-11-19', '2027-02-17', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (6, 'REC-DEMO-002', 6, 2, 1, 850.00, 'Efectivo', '2026-11-24 07:11:33.609682', '2026-11-24', '2026-12-24', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (8, 'REC-DEMO-004', 12, 2, 1, 850.00, 'Efectivo', '2026-11-27 07:11:33.609682', '2026-11-27', '2026-12-27', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (9, 'REC-DEMO-005', 14, 2, 1, 850.00, 'Tarjeta', '2026-11-28 07:11:33.609682', '2026-11-28', '2026-12-28', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (10, 'REC-DEMO-006', 8, 2, 1, 850.00, 'Efectivo', '2026-11-01 07:11:33.609682', '2026-11-01', '2026-12-01', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (11, 'REC-DEMO-007', 9, 2, 1, 850.00, 'Transferencia', '2026-11-03 07:11:33.609682', '2026-11-03', '2026-12-03', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (12, 'REC-DEMO-008', 10, 2, 1, 850.00, 'Efectivo', '2026-11-05 07:11:33.609682', '2026-11-05', '2026-12-05', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (13, 'REC-DEMO-009', 11, 2, 1, 850.00, 'Efectivo', '2026-10-15 07:11:33.609682', '2026-10-15', '2026-11-14', false, NULL);
+INSERT INTO public.pagos_membresia VALUES (14, 'REC-DEMO-010', 13, 1, 1, 150.00, 'Efectivo', '2026-11-26 07:11:33.609682', '2026-11-26', '2026-11-27', true, 'Cliente solicitó cambio a plan mensual');
 
 
 --
@@ -193,10 +194,10 @@ INSERT INTO public.pagos_membresia VALUES (14, 'REC-DEMO-010', 13, 1, 3, 150.00,
 -- Data for Name: rutinas_miembros; Type: TABLE DATA; Schema: public; Owner: -
 --
 
-INSERT INTO public.rutinas_miembros VALUES (1, 5, 11, 'Recomposición corporal y fuerza', 'Intermedio', 'Lunes (Empuje): Press banca 4x10, Press militar 3x10, Fondos 3x12.
+INSERT INTO public.rutinas_miembros VALUES (1, 5, 1, 'Recomposición corporal y fuerza', 'Intermedio', 'Lunes (Empuje): Press banca 4x10, Press militar 3x10, Fondos 3x12.
 Miércoles (Tirón): Dominadas asistidas 4x8, Remo con barra 4x10, Curl bíceps 3x12.
 Viernes (Pierna + Core): Sentadilla 4x8, Prensa 3x12, Plancha 3x60s.', true, '2026-11-19');
-INSERT INTO public.rutinas_miembros VALUES (2, 6, 11, 'Tonificación y resistencia cardiovascular', 'Principiante', 'Martes: Circuito funcional 35 min + abdominales 3x15.
+INSERT INTO public.rutinas_miembros VALUES (2, 6, 1, 'Tonificación y resistencia cardiovascular', 'Principiante', 'Martes: Circuito funcional 35 min + abdominales 3x15.
 Miércoles: Clase grupal de Spinning Cardio (18:00).
 Jueves: Tren inferior con peso corporal y mancuernas ligeras 4x12.', true, '2026-11-24');
 
@@ -205,7 +206,7 @@ Jueves: Tren inferior con peso corporal y mancuernas ligeras 4x12.', true, '2026
 -- Name: asistencias_checkin_id_checkin_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.asistencias_checkin_id_checkin_seq', 9, true);
+SELECT pg_catalog.setval('public.asistencias_checkin_id_checkin_seq', 10, true);
 
 
 --
@@ -261,7 +262,7 @@ SELECT pg_catalog.setval('public.movimientos_caja_id_movimiento_seq', 7, true);
 -- Name: pagos_membresia_id_pago_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.pagos_membresia_id_pago_seq', 14, true);
+SELECT pg_catalog.setval('public.pagos_membresia_id_pago_seq', 15, true);
 
 
 --
@@ -296,12 +297,12 @@ SELECT pg_catalog.setval('public.rutinas_miembros_id_rutina_seq', 2, true);
 -- Name: usuarios_id_usuario_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.usuarios_id_usuario_seq', 13, true);
+SELECT pg_catalog.setval('public.usuarios_id_usuario_seq', 18, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict QJ8ecgbCZ0CFjD1VRZVcCmOrsLv0jxKsou3JcQBTjHa7aA2GLOO4g3OcXTfjmrj
+\unrestrict jVNQa7tmjuF58yUbR4cFjHLB7I9gPSFT0DadxijqEF7QC56TMriQ11jJ5gAJSjx
 
