@@ -18,6 +18,8 @@ const loginLimiter = rateLimit({
 // Mostrar pantalla de Login
 router.get('/login', (req, res) => {
     if (req.session.usuario) {
+        if (req.session.usuario.rol === 'Cliente') return res.redirect('/mi-portal');
+        if (req.session.usuario.rol === 'Entrenador') return res.redirect('/clases');
         return res.redirect('/dashboard');
     }
     res.render('login', { error: null });
@@ -67,6 +69,9 @@ router.post('/login', loginLimiter, async (req, res) => {
         if (user.nombre_rol === 'Cliente') {
             return res.redirect('/mi-portal');
         }
+        if (user.nombre_rol === 'Entrenador') {
+            return res.redirect('/clases');
+        }
         res.redirect('/dashboard');
 
     } catch (error) {
@@ -77,6 +82,13 @@ router.post('/login', loginLimiter, async (req, res) => {
 
 // Dashboard principal con indicadores rápidos del día
 router.get('/dashboard', verificarSesion, async (req, res) => {
+    if (req.session.usuario.rol === 'Entrenador') {
+        return res.redirect('/clases');
+    }
+    if (req.session.usuario.rol === 'Cliente') {
+        return res.redirect('/mi-portal');
+    }
+
     try {
         const miembrosActivos = await pool.query('SELECT COUNT(*) FROM miembros WHERE activo = TRUE');
         const checkinsHoy = await pool.query(

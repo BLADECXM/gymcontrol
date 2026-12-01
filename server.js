@@ -74,6 +74,12 @@ app.get('/', (req, res) => {
     if (!req.session.usuario) {
         return res.redirect('/login');
     }
+    if (req.session.usuario.rol === 'Entrenador') {
+        return res.redirect('/clases');
+    }
+    if (req.session.usuario.rol === 'Cliente') {
+        return res.redirect('/mi-portal');
+    }
     res.redirect('/dashboard');
 });
 
