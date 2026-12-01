@@ -91,6 +91,25 @@ router.post('/estado/:id', permitirRoles('Administrador'), async (req, res) => {
     }
 });
 
+// Eliminar usuario permanentemente (evitando que el admin se elimine a sí mismo)
+router.post('/eliminar/:id', permitirRoles('Administrador'), async (req, res) => {
+    const { id } = req.params;
+    if (parseInt(id, 10) === req.session.usuario.id) {
+        return res.redirect('/usuarios?err=No puedes eliminar tu propio usuario.');
+    }
+
+    try {
+        await pool.query('DELETE FROM usuarios WHERE id_usuario = $1', [id]);
+        res.redirect('/usuarios?msg=Usuario eliminado correctamente.');
+    } catch (error) {
+        console.error('Error eliminando usuario:', error);
+        const msg = error.code === '23503'
+            ? 'No se puede eliminar porque tiene registros asociados (clases, pagos o caja). Desactívalo en su lugar.'
+            : 'No se pudo eliminar el usuario.';
+        res.redirect(`/usuarios?err=${encodeURIComponent(msg)}`);
+    }
+});
+
 // Exportar listado de usuarios a Excel (.xlsx)
 router.get('/exportar-excel', permitirRoles('Administrador'), async (req, res) => {
     try {
